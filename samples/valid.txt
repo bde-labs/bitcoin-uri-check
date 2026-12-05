@@ -1,0 +1,7 @@
+# Synthetic and published test-vector addresses only. Every line passes with checksums on.
+bitcoin:BC1QW508D6QEJXTDG4Y5R3ZARVARY0C5XW7KV8F3T4
+bitcoin:bc1p0xlxvlhemja6c4dqv22uapctqupfhlxm9h8z3k2e72q4k9hcz7vqzk5jj0?amount=20.3&label=Test
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?amount=50&message=Donation%20for%20project%20xyz
+bitcoin:3J98t1WpEZ73CNmQviecrnyiWrnqRhWNLy
+bitcoin:?lightning=lnbc420bogusinvoice
+BITCOIN:BC1QW508D6QEJXTDG4Y5R3ZARVARY0C5XW7KV8F3T4?AMOUNT=1
