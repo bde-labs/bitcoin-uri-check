@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+python3 -B -m bitcoin_uri_check samples/valid.txt >/dev/null 2>&1 || { echo "expected exit 0 for samples/valid.txt"; fail=1; }
+python3 -B -m bitcoin_uri_check --network testnet samples/valid_testnet.txt >/dev/null 2>&1 || { echo "expected exit 0 for samples/valid_testnet.txt"; fail=1; }
+python3 -B -m bitcoin_uri_check samples/fail.txt >/dev/null 2>&1
+[ $? -eq 1 ] || { echo "expected exit 1 for samples/fail.txt"; fail=1; }
+python3 -B -m bitcoin_uri_check --structure-only samples/structure_fail.txt >/dev/null 2>&1
+[ $? -eq 1 ] || { echo "expected exit 1 for samples/structure_fail.txt"; fail=1; }
+python3 -B -m bitcoin_uri_check --bogus >/dev/null 2>&1
+[ $? -eq 2 ] || { echo "expected exit 2 for --bogus"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fail=1; fi
+exit $fail
