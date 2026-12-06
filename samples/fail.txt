@@ -1,0 +1,16 @@
+# One line per error. Run with checksums on (the default).
+bitcoin:175tWpb8K1S7NmH4Zx6rewF9WQrcZv245W
+bitcoin:bc1qufgy354j3kmvuch987xe4s40836x3h0lg8f5nq
+bitcoin:bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3T4
+https://example.com/not-bitcoin
+bitcoin:
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?label=Luke-Jr&label=Matt
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?amount=42&amount=10
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?pop=callback%3a&req-pop=callback%3a
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?req-somethingyoudontunderstand=50
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?amount=50,000.00
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?amount=
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?amount=21000001
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?req-pop=https%3aevilwebsite.com
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?req-pop=tel%3a123
+bitcoin:1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2?pop=%zz
